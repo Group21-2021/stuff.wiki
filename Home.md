@@ -40,7 +40,7 @@ In this table, we group (21) had completed our stakeholder register for proposed
 [UAT](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/UAT%20GROUP21.xlsx)
 
 ### Timups
-
+[Timups](https://group21-2021.github.io/stuff/)
 ### Meeting Report
 [Iteration1](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Group%20Meeting%20Report%20Week1.docx)
 [Iteration2](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Group%20Meeting%20Report%20Week2.docx)

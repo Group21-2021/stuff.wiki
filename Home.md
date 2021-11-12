@@ -20,28 +20,28 @@ In this table, we group (21) had completed our stakeholder register for proposed
 |Mengze Chen|Account|-|L|L|L|The Invoice System, shall display pending customer invoices in ascending order in which invoices are to be paid.|
 
 ### Persona
-[Bill](Group21/PERSONA  Bill.docx)
-[Nora](Group21/PERSONA Nora.docx)
-[Nori](Group21/PERSONA Nori.docx)
+[Bill](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/PERSONA%20%20Bill.docx)
+[Nora](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/PERSONA%20Nora.docx)
+[Nori](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/PERSONA%20Nori.docx)
 
 ### Gantt chartGroup21/Risk Register.docx
-[Gantt chart](Group21/Agile Gantt chart.xlsx)
+[Gantt chart](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Agile%20Gantt%20chart.xlsx)
 
 ### Github boards
 
 
 ### Resource Requirement List
-[Resource Requirement List](Group21/Resource Requirement List.png)
+[Resource Requirement List](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Resource%20Requirement%20List.png)
 
 ### Risk Register
-[Risk Register](Group21/Risk Register.docx)
+[Risk Register](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Risk%20Register.docx)
 
 ### User Acceptance Test Results
-[UAT](Group21/UAT GROUP21.xlsx)
+[UAT](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/UAT%20GROUP21.xlsx)
 
 ### Timups
 
 ### Meeting Report
-[Iteration1](Group21/Group Meeting Report Week1.docx)
-[Iteration2](Group21/Group Meeting Report Week2.docx)
-[Iteration3](Group21/Group Meeting Report Week3.docx)
+[Iteration1](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Group%20Meeting%20Report%20Week1.docx)
+[Iteration2](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Group%20Meeting%20Report%20Week2.docx)
+[Iteration3](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Group%20Meeting%20Report%20Week3.docx)

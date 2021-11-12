@@ -28,7 +28,7 @@ In this table, we group (21) had completed our stakeholder register for proposed
 [Gantt chart](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Agile%20Gantt%20chart.xlsx)
 
 ### Github boards
-
+[In progress](https://github.com/Group21-2021/stuff/projects/1#column-16819149)
 
 ### Resource Requirement List
 [Resource Requirement List](https://github.com/Group21-2021/stuff/blob/1ff6a64b63ff23d2af72fb4e3e68da4f2d9e5207/Group21/Resource%20Requirement%20List.png)

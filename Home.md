@@ -21,7 +21,7 @@ In this table, we group (21) had completed our stakeholder register for proposed
 
 ### Persona
 [Bill](https://github.com/Group21-2021/stuff/blob/ad25dc534032a7e18906b22edaec173cf38c844d/Group21/PERSONA%20%20Bill.docx)
-[Nora](https://github.com/Group21-2021/stuff/blob/ad25dc534032a7e18906b22edaec173cf38c844d/Group21/PERSONA%20Nora.docx
+[Nora](https://github.com/Group21-2021/stuff/blob/ad25dc534032a7e18906b22edaec173cf38c844d/Group21/PERSONA%20Nora.docx)
 [Nori](https://github.com/Group21-2021/stuff/blob/ad25dc534032a7e18906b22edaec173cf38c844d/Group21/PERSONA%20Nori.docx)
 
 ### Gantt chartGroup21/Risk Register.docx
